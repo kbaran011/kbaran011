@@ -10,6 +10,13 @@ Open to new grad software engineering, full-stack, and applied ML roles.
 
 ---
 
+## Activity
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg">
+  <img alt="My GitHub contributions over the last year, including private repositories" src="assets/activity-light.svg" width="100%">
+</picture>
+
 ## Projects
 
 ### [FragMance](https://apps.apple.com/app/id6775969323) · iOS app on the App Store
