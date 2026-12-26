@@ -59,7 +59,7 @@ Canadian macroeconomic forecasting platform with a question-answering layer over
 
 ## Experience
 
-**Data Engineering Intern**, Duronm Textile Company · Izmir, Turkey · Jun – Aug 2026
+**Data and Business Systems Intern**, Duronm Textile Company · Izmir, Turkey · Jun – Aug 2026
 Python scripts to clean and merge order data, SQL queries for weekly finance reports, Excel tracking for invoices and payments.
 
 ## Skills
